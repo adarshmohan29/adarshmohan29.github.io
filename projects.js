@@ -55,6 +55,15 @@ Python · PyTorch · OpenVLA · LIBERO · Hydra · Weights & Biases · Slurm · 
     category: "Systems · ML",
   },
   {
+    repo: "llm-gateway",
+    title: "LLM Gateway",
+    tagline:
+      "Self-hosted LLM gateway in Go: one OpenAI-compatible API for OpenAI, Anthropic and Ollama, with team keys, rate limits, enforced budgets, auto model routing and priority queues.",
+    highlights: ["Interactive p99 10.2 s → 198 ms under 1.5× overload", "0 billed requests lost after kill -9 under load"],
+    tech: ["Go", "PostgreSQL", "Redis", "Docker", "Prometheus / Grafana", "OpenTelemetry"],
+    category: "Systems · LLM Infra",
+  },
+  {
     repo: "TriageMesh",
     title: "TriageMesh",
     tagline:
